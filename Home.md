@@ -35,8 +35,6 @@ ___
 
 
 ### <div align="center">🏋️Challenges🏋️</div>
-> [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
-
 > [Visual Force!](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Visualforce-Challenge)
 
 ### <div align="center">🦕Trailheads🦕</div>
