@@ -42,7 +42,7 @@ ___
 
 > [9/15/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-15-2021)
 
-> [9/16/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriorsy/wiki/Sept,-16-2021)
+> [9/16/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-16-2021)
 
 > [9/17/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-17-2021)
 
