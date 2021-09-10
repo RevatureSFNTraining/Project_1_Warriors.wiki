@@ -16,8 +16,8 @@ ___
 
 ### <div align="center"> Weekly Study Guides </div>
 
-
 ***
+**Empty**
 ___
 
 ### <div align="center">_Standup Log_</div>
@@ -31,6 +31,20 @@ ___
 > [9/9/21 - Project 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-9-2021)
 
 > [9/10/21 - Project 1](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Sept,-10-2021)
+
+</details>
+<details>
+  <summary markdown="span"><b>Week 5 Standup:</b></summary>
+
+> [9/13/21-Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-13,-2021)
+
+> [9/14/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-14-2021)
+
+> [9/15/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-15-2021)
+
+> [9/16/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriorsy/wiki/Sept,-16-2021)
+
+> [9/17/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-17-2021)
 
 </details>
 
