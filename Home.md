@@ -21,7 +21,6 @@ ___
 ___
 
 ### <div align="center">_Standup Log_</div>
-[Previous Weeks](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Home/#standup-log)
 <details>
   <summary markdown="span"><b>Week 4 Standup:</b></summary>
 
