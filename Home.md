@@ -4,13 +4,13 @@
 ___
 **Table of Contents:**
 
-* [Study Guides](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#-weekly-study-guides-)
+* [Study Guides](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#-weekly-study-guides-)
 
-* [Standups](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#standup-log)
+* [Standups](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#standup-log)
 
-* [Challenges](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
+* [Challenges](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
 
-* 🦕[Looking for something to do?](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
+* 🦕[Looking for something to do?](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
 
 ***
 
