@@ -18,6 +18,13 @@ ___
 
 ***
 * [Week 4 Review](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review)
+> * [HTML](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#html)
+
+> * [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#css)
+
+> * [Javascript](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#js)
+
+> * [Visualforce](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#visualforce)
 ___
 
 ### <div align="center">_Standup Log_</div>
