@@ -17,7 +17,7 @@ ___
 ### <div align="center"> Weekly Study Guides </div>
 
 ***
-**Empty**
+* [Week 4 Review](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review)
 ___
 
 ### <div align="center">_Standup Log_</div>
