@@ -65,4 +65,4 @@ _<div align="center">Looking for something to do? Add your name to the trailhead
 
 > [WEEK 4 Trails](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads)
 
-[Top](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#top)
+[⬆ Top](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#top)
