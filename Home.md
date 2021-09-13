@@ -13,7 +13,21 @@ ___
 
 * 🦕[Looking for something to do?](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
 
-* [ERD](https://raw.githubusercontent.com/RevatureSFNTraining/Project_1_Warriors/main/Database%20ER%20diagram%20(crow's%20foot).png)
+* [P1 ERD](https://raw.githubusercontent.com/RevatureSFNTraining/Project_1_Warriors/main/Database%20ER%20diagram%20(crow's%20foot).png)
+
+
+***
+
+### <div align="center">Project 1 Structure</div>
+* Liam: [Property] - available properties.
+
+* Matthew: [Maintenance Report] -
+
+* Joseph: [Account] - 
+
+* Christopher:[Maintenance Vendor] - View by branch, then by service type. 
+
+* Canbin: [Tenant] -
 
 ***
 
@@ -67,16 +81,5 @@ _<div align="center">Looking for something to do? Add your name to the trailhead
 
 > [WEEK 4 Trails](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads)
 
-
-### <div align="center">Project 1 Structure</div>
-* Liam: [properties] - available properties within company.
-
-* Matthew: [Maintenance Report] -
-
-* Joseph: [Account] - 
-
-* Christopher:[Maintenance Vendor] - View by branch, then by service type. 
-
-* Canbin: [Tenant] -
 
 [⬆ Top](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#top)
