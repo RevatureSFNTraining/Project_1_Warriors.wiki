@@ -67,4 +67,16 @@ _<div align="center">Looking for something to do? Add your name to the trailhead
 
 > [WEEK 4 Trails](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads)
 
+
+### <div align="center">Project 1 Structure</div>
+* Liam: [properties] - available properties within company.
+
+* Matthew: [Maintenance Report] -
+
+* Joseph: [Account] - 
+
+* Christopher:[Maintenance Vendor] - View by branch, then by service type. 
+
+* Canbin: [Tenant] -
+
 [⬆ Top](https://github.com/RevatureSFNTraining/project_1_warriors/wiki#top)
