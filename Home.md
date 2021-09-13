@@ -34,14 +34,16 @@ ___
 ### <div align="center"> Weekly Study Guides </div>
 
 ***
-* 🚫 [Week 4 Review](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review)
-> * 🚫 [HTML](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#html)
+* ✔️ [Week 4 Review](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review)
+> * ∅ [HTML](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#html)
 
-> * 🚫 [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#css)
+> * ∅ [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#css)
 
-> * 🚫 [Javascript](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#js)
+> * ∅ [Javascript](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#js)
 
 > * ✔️ [Visualforce](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#visualforce)
+
+* 🚩 [Week 5 Prep](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-5-prep)
 ___
 
 ### <div align="center">_Standup Log_</div>
