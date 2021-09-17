@@ -12,9 +12,9 @@
 
 ### Chatter
 •[Chatter Feed](https://help.salesforce.com/articleView?id=collab_feed_overview.htm&type=5)
-•[Chatter Groups](https://help.salesforce.com/articleView?id=collab_group_about.htm&type=5)
-•[Following](https://help.salesforce.com/articleView?id=collab_following.htm&type=5)
-•[Chatter Security](https://help.salesforce.com/articleView?id=collab_pbr_profiles.htm&type=5)
+<br/>•[Chatter Groups](https://help.salesforce.com/articleView?id=collab_group_about.htm&type=5)
+<br/>•[Following](https://help.salesforce.com/articleView?id=collab_following.htm&type=5)
+<br/>•[Chatter Security](https://help.salesforce.com/articleView?id=collab_pbr_profiles.htm&type=5)
 
 ### Activities
 •[Tasks](https://help.salesforce.com/articleView?id=tasks.htm&type=5)
