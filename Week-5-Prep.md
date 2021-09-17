@@ -1,3 +1,39 @@
+# Week 5(Week4 topics)
+
+## Administration Topics
+
+### [Communities](https://help.salesforce.com/articleView?id=networks_resources.htm&type=5)
+
+### Organization Setup
+•[Company Information](https://help.salesforce.com/articleView?id=company_information_fields.htm&type=5)
+<br/> &emsp; o [Fiscal Year](https://help.salesforce.com/articleView?id=admin_about_cfy.htm&type=5)
+<br/> &emsp; o [Currency Management](https://help.salesforce.com/articleView?id=admin_language_locale_currency.htm&type=5)
+•[Network Access](https://help.salesforce.com/articleView?id=security_networkaccess.htm&type=5)
+
+### Chatter
+•[Chatter Feed](https://help.salesforce.com/articleView?id=collab_feed_overview.htm&type=5)
+•[Chatter Groups](https://help.salesforce.com/articleView?id=collab_group_about.htm&type=5)
+•[Following](https://help.salesforce.com/articleView?id=collab_following.htm&type=5)
+•[Chatter Security](https://help.salesforce.com/articleView?id=collab_pbr_profiles.htm&type=5)
+
+### Activities
+•[Tasks](https://help.salesforce.com/articleView?id=tasks.htm&type=5)
+•[Events](https://help.salesforce.com/articleView?id=events_and_calendars.htm&type=5)
+•[Public Calendars](https://help.salesforce.com/articleView?id=customize_groupcal.htm&type=5)
+•[Multiday Events](https://help.salesforce.com/articleView?id=customizeactivities_eventcaloptions.htm&type=5)
+
+### Lightning Limitations
+•Use Cases for Declarative Customizations
+
+### External Applications
+•[External Email Services](https://help.salesforce.com/articleView?id=email_integration_admin_overview.htm&type=5)
+•Heroku
+
+### App Exchange Use Cases
+
+
+
+
 # Week 5 Prep
 
 ## Development
