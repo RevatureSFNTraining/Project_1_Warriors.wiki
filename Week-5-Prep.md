@@ -47,7 +47,7 @@
 <br/>•[Schedulable](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_scheduler.htm)   
 
 ### [Salesforce Connect](https://help.salesforce.com/articleView?id=platform_connect_about.htm&type=5)
-Integrating with External Data   
+### Integrating with External Data   
 •[Consuming REST Services](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_http.htm)   
 <br/>•Consuming SOAP Services   
 <br/>•[Apex Callouts](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts.htm)   
