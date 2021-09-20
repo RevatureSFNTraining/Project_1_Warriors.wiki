@@ -73,6 +73,21 @@ ___
 > [9/17/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-17-2021)
 
 </details>
+<details>
+  <summary markdown="span"><b>Week 6 Standup:</b></summary>
+
+> [9/20/21-Project 1](https://github.com/RevatureSFNTraining/Project_1_Warriors/wiki/Sept,-20-2021)
+
+> [9/21/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-21-2021)
+
+> [9/22/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-22-2021)
+
+> [9/23/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-23-2021)
+
+> [9/24/21 - Project 1](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-24-2021)
+
+</details>
+
 
 
 ### <div align="center">🏋️Challenges🏋️</div>
