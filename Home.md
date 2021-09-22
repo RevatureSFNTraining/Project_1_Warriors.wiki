@@ -44,6 +44,8 @@ ___
 > * ✔️ [Visualforce](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#visualforce)
 
 * 🚩 [Week 5 Prep](https://github.com/RevatureSFNTraining/Project_1_Warriors/wiki/Week-5-Prep)
+* ✔️ [Week 5 Review](https://github.com/RevatureSFNTraining/Project_1_Warriors/wiki/Week-5-Review-Questions)
+* 🚩 [Week 6 Prep]()
 ___
 
 ### <div align="center">_Standup Log_</div>
