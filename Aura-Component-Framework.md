@@ -1,5 +1,5 @@
 # Module - Aura Component Framework
-
+0️⃣1️⃣2️⃣3️⃣4️⃣5️⃣
 This module introduces the Lightning Aura Component framework and single-page applications.
 
 ## Table of Contents
@@ -7,9 +7,22 @@ This module introduces the Lightning Aura Component framework and single-page ap
 * [Naming](#naming)
 * [Lightning Web Components](#lightning-web-components)
 * [Embracing the New Ambience](#embracing-the-new-ambience)
-* [The Value of Single-Page Applications](#the-value-of-single-page-applications)
+
+**AURA COMPONENTS:**
+* 1️⃣[The Value of Single-Page Applications](#the-value-of-single-page-applications)
+	* Lightning Component Framework
+	* Variety of Functionality
+	* MVC vs. MVCC
+	* Components
 * [Components, Components, and Components](#components-components-and-components)
-* [Aura Component Bundles](#aura-component-bundles)
+* 2️⃣ [Aura Component Bundles](#aura-component-bundles)
+	* Component, Controller, Helper, Style, Documentation, Renderer, Design, SVG
+	* Rememeber the 8 pieces to bundled components
+	* Component and Controller are closely binded - framework is aware of thier relationship
+	* Controller Logicless, calling on the helper
+	* Controller Logicless, calling on the helper
+
+
 * [Viewing aura components](#viewing-aura-components)
 	* [Lightning applications](#lightning-applications)
 	* [Component Accessibility Interfaces](#component-accessibility-interfaces)
