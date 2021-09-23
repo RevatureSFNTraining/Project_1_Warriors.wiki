@@ -1,8 +1,8 @@
-### [☐ Click Here](https://github.com/RevatureSFNTraining/project_1_warriors/wiki/Sept,-23-2021) for today's Standup!
+### [☐ Click Here](https://github.com/RevatureSFNTraining/Project_2_Warriors/wiki) for today's Standup!
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review) for this weeks worksheet!
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/Project_1_Warriors/projects/1) for kanban board.
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/project_0_warriors/wiki) for P0 Home.
-### [☐ Home Page](https://github.com/RevatureSFNTraining/project_1_warriors/wiki) 
+### [☐ Home Page](https://github.com/RevatureSFNTraining/Project_2_Warriors/wiki) 
 
 ![Alt Text](https://c.tenor.com/tuvk4qUAcaUAAAAi/baby-yoda-star-wars.gif)
 
